@@ -230,7 +230,7 @@
 
 ## 米莉拉：关键物品制作补丁 / Milira: Key Component Patch
 
-> **📦 下载**：[最新版本（Release）](https://github.com/1579486875/MiliraKeyComponents/releases/latest) —— 下载 zip，解压后放进 `Mods\` 目录，排在米莉拉天空精灵之后。
+> **📦 下载**：[最新版本（Release）](https://github.com/1579486875/MiliraKeyComponents/发布包/latest) —— 下载 zip，解压后放进 `Mods\` 目录，排在米莉拉天空精灵之后。
 
 把米莉拉系模组里**只能靠兑换、贸易或任务获得的关键件**接回生产链。
 
@@ -238,7 +238,7 @@
 只装米莉拉本体就能用（15 条配方）；再装米帝拓展会自动解锁另外 6 条。
 
 - packageId：`gnh.cn.cys.milirakeycomponents`
-- 支持版本：1.6 / 1.7 ｜ 模组版本：**1.6.13**
+- 支持版本：1.6 / 1.7 ｜ 模组版本：**1.6.14**
 - 必需依赖：米莉拉天空精灵（`Ancot.MiliraRace`，工坊 3256974620）
 - 必需依赖：**Harmony**（`brrainz.harmony`，工坊 2009463077）—— **v1.6.7 起**，原因见下面的「原版工作台制作」
 - 可选依赖：米莉拉派系：米莉拉帝国（`Ariandel.MiliraImperium`，工坊 3588393755）
