@@ -230,7 +230,7 @@
 
 ## 米莉拉：关键物品制作补丁 / Milira: Key Component Patch
 
-> **📦 下载**：[最新版本（Release）](https://github.com/1579486875/MiliraKeyComponents/发布包/latest) —— 下载 zip，解压后放进 `Mods\` 目录，排在米莉拉天空精灵之后。
+> **📦 下载**：[最新版本（Release）](https://github.com/1579486875/MiliraKeyComponents/releases/latest) —— 下载 zip，解压后放进 `Mods\` 目录，排在米莉拉天空精灵之后。
 
 把米莉拉系模组里**只能靠兑换、贸易或任务获得的关键件**接回生产链。
 
