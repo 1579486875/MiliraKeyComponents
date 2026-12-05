@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>米莉拉：关键物品制作补丁</name>
+  <author>大赢经直插白皮赢道</author>
+  <packageId>gnh.cn.cys.milirakeycomponents</packageId>
+  <url>https://github.com/1579486875/MiliraKeyComponents</url>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>1.6.14</modVersion>
+  <modIconPath>MKC/ModIcon</modIconPath>
+  <modDependencies>
+    <li>
+      <packageId>Ancot.MiliraRace</packageId>
+      <displayName>Milira Race</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3256974620</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ancot.MiliraRace</li>
+    <li>Ariandel.MiliraImperium</li>
+  </loadAfter>
+  <description>米莉拉系模组里有几样关键物品，是很多高级配方的必备材料：谐振子、太阳熔炉炉心模型、六种职阶许可、灵能核心、卡冈都亚核心、金色米莉拉之羽。
+
+这些东西原本只能靠商队买、贸易换，或者动手去抢，能到手多少全看运气。这个补丁为其中 21 件补齐了工作台配方。
+
+能造什么（共 21 条）
+
+只装米莉拉种族时可用，15 条：
+· 谐振子：单件，另有批量版一次 10 件
+· 太阳熔炉炉心模型：单件，配方挂在太阳熔炉上
+· 六种职阶许可（士兵 / 骑士 / 主教 / 战车 / 国王 / 王后）：每种都有单件版；前四种另有批量版一次 10 件，国王和王后一次 3 件
+
+还需要米莉拉帝国，6 条：
+· 灵能核心：单件，批量版一次 5 件
+· 卡冈都亚核心：单件，批量版一次 3 件
+· 金色米莉拉之羽：单件，批量版一次 5 件
+
+没装米莉拉帝国时这 6 条会整条跳过，不报错，也不影响其它配方。
+
+配方会出现在对应的工作台上，用起来与原生配方无异：选料、排队、等人做完。
+
+怎么用
+
+装进 Mods 目录、游戏里启用就行，配方会自动挂到对应工作台。但 21 条全都有研究前置，对应科技没解锁之前不会出现。
+
+米莉拉自己的工作台按原速制作；「简单模式」下，原版工作台（机械加工台 / 精密装配台）也会挂上同样的配方，但工作量是 2.5 倍。平衡模式只在她的台子上出现。
+
+「选项 → 模组设置 → 米莉拉：关键件制造」里可以切换简单、平衡两种制作模式。
+
+几点要注意
+
+· 职阶许可的自制成本和市价基本持平，约 0.89~1.11 倍，靠自制套不了利。
+· 太阳熔炉的第一枚炉心模型还是得买。配方挂在太阳熔炉上，而太阳熔炉本身要先拿一枚炉心模型做分析才能解锁，所以第一枚只能从商队拿，之后才能自己造。
+· 全是新增配方，不改原模组任何一个文件。卸掉后配方消失，但存档里会留一行本模组 GameComponent 的类型名 —— 细节见下方「存档影响」。
+
+语言
+
+配方名称和说明有简中、繁中、英文三种。
+
+模组信息
+
+适用版本　RimWorld 1.6 / 1.7
+前置依赖　Harmony、米莉拉种族（Ancot.MiliraRace）
+可选依赖　米莉拉帝国（Ariandel.MiliraImperium），提供上面那 6 条配方
+作者　　　大赢经直插白皮赢道
+AI 协作　代码由 DeepSeek娘·汐蓝 辅助编写，作者负责设计、审阅与实机验证
+存档影响　加装或移除都不用开新档（会在存档里留一行空的 GameComponent 类型名；移除后读档有 2 条红字，游戏会自动跳过并清理，不崩不坏档）
+仓库　　　https://github.com/1579486875/MiliraKeyComponents</description>
+</ModMetaData>
