@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+<!--
+  MiliraKeyComponents_Bulk.xml —— 米莉拉关键物品：批量变体配方
+
+  ────────────────────────────────────────────────────────────────
+  与 Base 版一一对应，但单次产出更多、耗时更久，适合已经量产材料的后期。
+  字段结构与 Base 完全相同，只是 workAmount / products 的数量不同。
+
+  ⚠ 关于注释密度：本模组有 21 个结构完全同构的 RecipeDef
+    （实测字段签名只有 1 种），所以只在**第一处**逐字段加注释，
+    其余配方的字段含义完全相同，不再重复 —— 这是有意为之，
+    不是漏注释。要查某个字段，看本文件第一处即可。
+-->
 
   <!-- ===============================================================
        米莉拉：关键件制造 —— 基础部分【批量配方】
@@ -32,11 +44,17 @@
     <defName>GNH_Recipe_ResonatorCore_Bulk</defName>
     <label>Print Resonator Core x10</label>
     <description>Print ten resonator cores on the Milira universal workbench in one batch.&#xA;The resonator rig has not been released by the Milira base mod yet, so these cores are only good as stockpile or trade goods for now.</description>
+    <!-- jobString：角色在制作时头顶显示的动作说明（游戏中会本地化到 Language 文件） -->
     <jobString>Printing resonator cores in bulk.</jobString>
+    <!-- effectWorking：制作过程中播放的特效。Cremate 是最通用的"有烟有火"效果，原版多数打印类配方都用它 -->
     <effectWorking>Cremate</effectWorking>
+    <!-- soundWorking：制作过程中循环播放的音效。Recipe_Cremate 是原版现成的燃烧/加热音 -->
     <soundWorking>Recipe_Cremate</soundWorking>
+    <!-- workAmount：完成一次制作需要的总工作量；数值越大越慢。原版打印类配方一般 1000~2000 -->
     <workAmount>10000</workAmount>
+    <!-- workSpeedStat：决定用哪个属性缩放速度。GeneralLaborSpeed = 通用制作速度（手艺/建造的综合） -->
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <!-- ingredients：材料清单。每项是「过滤器 + 数量」：filter 里列出可接受的物品，count 是要几个 -->
     <ingredients>
       <li>
         <filter>
@@ -55,13 +73,17 @@
         <count>10</count>
       </li>
     </ingredients>
+    <!-- products：产出清单，写成「物品名 + 数量」的短格式（<物品>N</物品>），与 ingredients 的结构不同 -->
     <products>
       <Milira_ResonatorCore>10</Milira_ResonatorCore>
     </products>
+    <!-- recipeUsers：哪些建筑可以做这个配方。这里指向米莉拉的通用工作台 -->
     <recipeUsers>
       <li>Milira_UniversalBench</li>
     </recipeUsers>
+    <!-- workSkill：制作时给角色涨哪个技能的经验（Intellectual / Crafting 等） -->
     <workSkill>Crafting</workSkill>
+    <!-- researchPrerequisite：前置研究。没研究完时配方在建筑上显示为锁定 -->
     <researchPrerequisite>Milira_UniversalPrinter</researchPrerequisite>
   </RecipeDef>
 

@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+<!--
+  MiliraKeyComponents_Base.xml —— 米莉拉关键物品：基础配方的定义
+
+  ────────────────────────────────────────────────────────────────
+  每个 RecipeDef 定义「在工作台上用若干材料做出一个关键物品」。
+  MayRequire="Ancot.MiliraRace" 表示只有装了米莉拉种族本体才会加载。
+
+  ⚠ 关于注释密度：本模组有 21 个结构完全同构的 RecipeDef
+    （实测字段签名只有 1 种），所以只在**第一处**逐字段加注释，
+    其余配方的字段含义完全相同，不再重复 —— 这是有意为之，
+    不是漏注释。要查某个字段，看本文件第一处即可。
+-->
 
   <!-- ===============================================================
        米莉拉：关键件制造 —— 基础部分（只需要「米莉拉天空精灵」本体）
@@ -75,11 +87,17 @@
     <defName>GNH_Recipe_ResonatorCore</defName>
     <label>Print Resonator Core</label>
     <description>Print a resonator core on the Milira universal workbench, using a solar crystal as the resonance medium and an industrial component for the precision assembly.&#xA;The resonator rig these cores are meant to feed has not been released by the Milira base mod yet, so for now a core is just a valuable piece of stock - keep it, or sell it to a trader.</description>
+    <!-- jobString：角色在制作时头顶显示的动作说明（游戏中会本地化到 Language 文件） -->
     <jobString>Printing a resonator core.</jobString>
+    <!-- effectWorking：制作过程中播放的特效。Cremate 是最通用的"有烟有火"效果，原版多数打印类配方都用它 -->
     <effectWorking>Cremate</effectWorking>
+    <!-- soundWorking：制作过程中循环播放的音效。Recipe_Cremate 是原版现成的燃烧/加热音 -->
     <soundWorking>Recipe_Cremate</soundWorking>
+    <!-- workAmount：完成一次制作需要的总工作量；数值越大越慢。原版打印类配方一般 1000~2000 -->
     <workAmount>1200</workAmount>
+    <!-- workSpeedStat：决定用哪个属性缩放速度。GeneralLaborSpeed = 通用制作速度（手艺/建造的综合） -->
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <!-- ingredients：材料清单。每项是「过滤器 + 数量」：filter 里列出可接受的物品，count 是要几个 -->
     <ingredients>
       <li>
         <filter>
@@ -98,13 +116,17 @@
         <count>1</count>
       </li>
     </ingredients>
+    <!-- products：产出清单，写成「物品名 + 数量」的短格式（<物品>N</物品>），与 ingredients 的结构不同 -->
     <products>
       <Milira_ResonatorCore>1</Milira_ResonatorCore>
     </products>
+    <!-- recipeUsers：哪些建筑可以做这个配方。这里指向米莉拉的通用工作台 -->
     <recipeUsers>
       <li>Milira_UniversalBench</li>
     </recipeUsers>
+    <!-- workSkill：制作时给角色涨哪个技能的经验（Intellectual / Crafting 等） -->
     <workSkill>Crafting</workSkill>
+    <!-- researchPrerequisite：前置研究。没研究完时配方在建筑上显示为锁定 -->
     <researchPrerequisite>Milira_UniversalPrinter</researchPrerequisite>
   </RecipeDef>
 

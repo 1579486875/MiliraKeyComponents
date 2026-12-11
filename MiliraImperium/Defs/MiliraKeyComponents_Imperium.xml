@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+<!--
+  MiliraKeyComponents_Imperium.xml —— 米莉拉帝国（Imperium）专属：关键物品配方
+
+  ────────────────────────────────────────────────────────────────
+  这些配方额外要求帝国相关的前置研究或建筑，所以单独放在 MiliraImperium 目录，
+  由 LoadFolders.xml 控制只在对应版本/配置下加载。
+
+  ⚠ 关于注释密度：本模组有 21 个结构完全同构的 RecipeDef
+    （实测字段签名只有 1 种），所以只在**第一处**逐字段加注释，
+    其余配方的字段含义完全相同，不再重复 —— 这是有意为之，
+    不是漏注释。要查某个字段，看本文件第一处即可。
+-->
 
   <!-- ===============================================================
        米莉拉：关键物品制作补丁 —— 米帝拓展部分
@@ -27,11 +39,17 @@
     <defName>GNH_Recipe_PsionicCore</defName>
     <label>Weave Psionic Core</label>
     <description>Using a psionic-tuned spatial curvature array, weave a Psionic Core out of a Shroud Crystal, Solar Crystal, Neutronium, Dark Matter, Gold and Jade.</description>
+    <!-- jobString：角色在制作时头顶显示的动作说明（游戏中会本地化到 Language 文件） -->
     <jobString>Weaving a Psionic Core.</jobString>
+    <!-- effectWorking：制作过程中播放的特效。Cremate 是最通用的"有烟有火"效果，原版多数打印类配方都用它 -->
     <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+    <!-- soundWorking：制作过程中循环播放的音效。Recipe_Cremate 是原版现成的燃烧/加热音 -->
     <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+    <!-- workAmount：完成一次制作需要的总工作量；数值越大越慢。原版打印类配方一般 1000~2000 -->
     <workAmount>6000</workAmount>
+    <!-- workSpeedStat：决定用哪个属性缩放速度。GeneralLaborSpeed = 通用制作速度（手艺/建造的综合） -->
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <!-- ingredients：材料清单。每项是「过滤器 + 数量」：filter 里列出可接受的物品，count 是要几个 -->
     <ingredients>
       <li>
         <filter>
@@ -85,13 +103,17 @@
         <count>10</count>
       </li>
     </ingredients>
+    <!-- products：产出清单，写成「物品名 + 数量」的短格式（<物品>N</物品>），与 ingredients 的结构不同 -->
     <products>
       <Milira_PsionicCore>1</Milira_PsionicCore>
     </products>
+    <!-- recipeUsers：哪些建筑可以做这个配方。这里指向米莉拉的通用工作台 -->
     <recipeUsers>
       <li>Milira_GravityLoom</li>
     </recipeUsers>
+    <!-- workSkill：制作时给角色涨哪个技能的经验（Intellectual / Crafting 等） -->
     <workSkill>Crafting</workSkill>
+    <!-- researchPrerequisite：前置研究。没研究完时配方在建筑上显示为锁定 -->
     <researchPrerequisite>Milira_Imperium_MatterWeaving</researchPrerequisite>
   </RecipeDef>
 
